@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Thử nghiệm",
+  "description": "Hệ thống AI sinh đề luyện tập thông minh, soạn bài giảng slide và trợ lý giảng dạy chuyên sâu.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
